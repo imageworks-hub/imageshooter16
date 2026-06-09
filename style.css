@@ -1,0 +1,32 @@
+body{
+    margin:0;
+    background:#000;
+    overflow:hidden;
+    touch-action:none;
+}
+
+canvas{
+    display:block;
+    width:100vw;
+    height:100vh;
+    background:#020514;
+}
+
+#ui{
+    position:fixed;
+    bottom:20px;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    z-index:10;
+}
+
+button{
+    width:80px;
+    height:80px;
+    border:none;
+    border-radius:50%;
+    font-size:30px;
+    background:rgba(255,255,255,.2);
+    color:white;
+}
